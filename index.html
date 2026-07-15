@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>martin.dev — Full Stack Developer</title>
+  <meta name="description" content="martin.dev — Full Stack Developer specializing in JavaScript, TypeScript, and Python. AI-Powered with Kiro." />
+
+  <!-- Google Fonts: Space Grotesk + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6.4.0 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- AOS (Animate On Scroll) CSS 2.3.4 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
+  <!-- Site Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader">
+    <span>martin.dev</span>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div id="cursor"></div>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="nav-brand">martin.dev</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navbar">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div id="particles-js"></div>
+    <div class="hero-content">
+      <h1 class="hero-brand">martin.dev</h1>
+      <p class="hero-subtitle"><span id="typed-text"></span></p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">Ver Proyectos</a>
+        <a href="#contact" class="btn btn-outline">Contactar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="section-container">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <p class="section-subtitle">Full Stack developer passionate about building great products with AI</p>
+      <div class="about-wrapper">
+        <div class="about-image">
+          <div class="avatar-wrapper">
+            <img class="avatar" src="assets/img/avatar.jpg" alt="martin.dev" />
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="bio">
+            Hi, I'm <strong>martin.dev</strong> — a Full Stack Developer specializing in JavaScript, TypeScript, and Python. 
+            I build scalable web applications, RESTful APIs, and data-driven tools. 
+            I integrate AI into my workflow using <strong>Kiro</strong>, which lets me iterate faster and ship higher quality code.
+          </p>
+          <span class="kiro-badge"><i class="fas fa-robot"></i> Powered by Kiro AI</span>
+          <div class="counters">
+            <div class="counter-item">
+              <div class="counter" data-target="25">0</div>
+              <span class="counter-label">Projects Completed</span>
+            </div>
+            <div class="counter-item">
+              <div class="counter" data-target="3">0</div>
+              <span class="counter-label">Years Experience</span>
+            </div>
+            <div class="counter-item">
+              <div class="counter" data-target="15">0</div>
+              <span class="counter-label">Technologies</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="section-container">
+      <h2 class="section-title">My <span>Skills</span></h2>
+      <p class="section-subtitle">Technologies I work with daily</p>
+      <div class="skills-grid">
+        <div class="skills-group">
+          <h3 class="skills-group-title"><i class="fas fa-code"></i> Frontend</h3>
+          <div class="skill-item" data-width="90">
+            <div class="skill-label"><span>JavaScript</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-width="85">
+            <div class="skill-label"><span>TypeScript</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-width="80">
+            <div class="skill-label"><span>React</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-width="88">
+            <div class="skill-label"><span>CSS / Tailwind</span><span>88%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+        </div>
+        <div class="skills-group">
+          <h3 class="skills-group-title"><i class="fas fa-server"></i> Backend &amp; Python</h3>
+          <div class="skill-item" data-width="82">
+            <div class="skill-label"><span>Node.js</span><span>82%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-width="80">
+            <div class="skill-label"><span>Python</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-width="75">
+            <div class="skill-label"><span>FastAPI</span><span>75%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-width="78">
+            <div class="skill-label"><span>SQL / PostgreSQL</span><span>78%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+        </div>
+        <div class="skills-group">
+          <h3 class="skills-group-title"><i class="fas fa-robot"></i> AI &amp; Tools</h3>
+          <div class="skill-item" data-width="92">
+            <div class="skill-label"><span>Kiro AI</span><span>92%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-width="90">
+            <div class="skill-label"><span>Git / GitHub</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-width="72">
+            <div class="skill-label"><span>Docker</span><span>72%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-width="70">
+            <div class="skill-label"><span>AWS / Cloud</span><span>70%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="section-container">
+      <h2 class="section-title">My <span>Projects</span></h2>
+      <p class="section-subtitle">A selection of things I've built — replace with your real work</p>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="card-header">
+            <h3 class="card-title">AI Dashboard</h3>
+            <div class="card-badges">
+              <span class="badge badge-primary">TypeScript</span>
+              <span class="badge badge-secondary">React</span>
+              <span class="badge badge-accent">FastAPI</span>
+            </div>
+          </div>
+          <p class="card-description">Real-time analytics dashboard with AI-powered insights. Built with React and a Python FastAPI backend.</p>
+          <div class="card-links">
+            <a href="#" class="btn-sm"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#" class="btn-sm"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <h3 class="card-title">E-Commerce Platform</h3>
+            <div class="card-badges">
+              <span class="badge badge-primary">Next.js</span>
+              <span class="badge badge-secondary">Node.js</span>
+              <span class="badge badge-accent">PostgreSQL</span>
+            </div>
+          </div>
+          <p class="card-description">Full-featured e-commerce platform with product management, cart, and Stripe payment integration.</p>
+          <div class="card-links">
+            <a href="#" class="btn-sm"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#" class="btn-sm"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <h3 class="card-title">Python Scraper API</h3>
+            <div class="card-badges">
+              <span class="badge badge-primary">Python</span>
+              <span class="badge badge-secondary">FastAPI</span>
+              <span class="badge badge-accent">Docker</span>
+            </div>
+          </div>
+          <p class="card-description">Asynchronous web scraping microservice exposing a REST API with rate limiting and caching.</p>
+          <div class="card-links">
+            <a href="#" class="btn-sm"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#" class="btn-sm"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <h3 class="card-title">Chat App</h3>
+            <div class="card-badges">
+              <span class="badge badge-primary">JavaScript</span>
+              <span class="badge badge-secondary">Socket.io</span>
+              <span class="badge badge-accent">Redis</span>
+            </div>
+          </div>
+          <p class="card-description">Real-time chat application supporting rooms, direct messages, and file sharing via WebSockets.</p>
+          <div class="card-links">
+            <a href="#" class="btn-sm"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#" class="btn-sm"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <h3 class="card-title">DevOps Pipeline</h3>
+            <div class="card-badges">
+              <span class="badge badge-primary">Docker</span>
+              <span class="badge badge-secondary">GitHub Actions</span>
+              <span class="badge badge-accent">AWS</span>
+            </div>
+          </div>
+          <p class="card-description">Automated CI/CD pipeline with containerization, testing, and zero-downtime deployment to AWS.</p>
+          <div class="card-links">
+            <a href="#" class="btn-sm"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#" class="btn-sm"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <h3 class="card-title">ML Model API</h3>
+            <div class="card-badges">
+              <span class="badge badge-primary">Python</span>
+              <span class="badge badge-secondary">scikit-learn</span>
+              <span class="badge badge-accent">FastAPI</span>
+            </div>
+          </div>
+          <p class="card-description">Machine learning model served as a REST API with automatic retraining, versioning, and monitoring.</p>
+          <div class="card-links">
+            <a href="#" class="btn-sm"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#" class="btn-sm"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <div class="section-container">
+      <h2 class="section-title">Work <span>Experience</span></h2>
+      <p class="section-subtitle">My professional journey so far</p>
+      <div class="timeline">
+
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3 class="company">Tech Startup Co.</h3>
+            <p class="role">Senior Full Stack Developer</p>
+            <span class="date">Jan 2023 – Present</span>
+            <ul class="achievements">
+              <li>Built and maintained React + Node.js applications serving 50k+ users</li>
+              <li>Integrated Kiro AI into the development workflow, reducing feature delivery time by 40%</li>
+              <li>Architected microservices infrastructure using Docker and AWS ECS</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3 class="company">Digital Agency XYZ</h3>
+            <p class="role">Full Stack Developer</p>
+            <span class="date">Mar 2021 – Dec 2022</span>
+            <ul class="achievements">
+              <li>Developed Python/FastAPI backends for 10+ client projects</li>
+              <li>Led frontend migrations from jQuery to modern React/TypeScript</li>
+              <li>Implemented CI/CD pipelines reducing deployment time by 60%</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3 class="company">Freelance / Remote</h3>
+            <p class="role">Full Stack Developer</p>
+            <span class="date">Jun 2020 – Feb 2021</span>
+            <ul class="achievements">
+              <li>Built e-commerce platforms and REST APIs for SME clients</li>
+              <li>Delivered 8 projects on time using agile methodologies</li>
+              <li>Stack: JavaScript, Python, PostgreSQL, Docker</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section id="blog">
+    <div class="section-container">
+      <h2 class="section-title">Latest <span>Posts</span></h2>
+      <p class="section-subtitle">Thoughts on code, AI, and building things</p>
+      <div class="blog-grid">
+
+        <article class="blog-card" data-aos="fade-up">
+          <div class="blog-image" style="background: linear-gradient(135deg, #00d4ff, #7c3aed)"></div>
+          <div class="blog-content">
+            <div class="blog-tags">
+              <span class="tag">AI</span>
+              <span class="tag">Kiro</span>
+            </div>
+            <h3 class="blog-title">How Kiro Changed My Development Workflow</h3>
+            <span class="blog-date">January 2025</span>
+            <a href="#" class="blog-link">Leer más →</a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="blog-image" style="background: linear-gradient(135deg, #7c3aed, #00ff41)"></div>
+          <div class="blog-content">
+            <div class="blog-tags">
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+            </div>
+            <h3 class="blog-title">Building Production-Ready APIs with FastAPI</h3>
+            <span class="blog-date">December 2024</span>
+            <a href="#" class="blog-link">Leer más →</a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="blog-image" style="background: linear-gradient(135deg, #00ff41, #00d4ff)"></div>
+          <div class="blog-content">
+            <div class="blog-tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">React</span>
+            </div>
+            <h3 class="blog-title">TypeScript Patterns I Use in Every Project</h3>
+            <span class="blog-date">November 2024</span>
+            <a href="#" class="blog-link">Leer más →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <p>&copy; 2025 martin.dev — Built with <span class="accent">❤</span> and Kiro AI</p>
+  </footer>
+
+  <!-- CDN Scripts (deferred to bottom of body) -->
+  <!-- particles.js 2.0.0 -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <!-- typed.js 2.0.12 -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12/dist/typed.umd.js"></script>
+  <!-- ScrollReveal 4.0.9 -->
+  <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
+  <!-- AOS JS 2.3.4 -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- Main application script -->
+  <script src="js/main.js"></script>
+</body>
+</html>
